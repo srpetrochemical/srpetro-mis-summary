@@ -172,7 +172,7 @@ export function AuthProvider({ children }) {
             fileName: `profile_${user.name.replace(/\s+/g, '_')}`,
             mimeType: file.type,
             base64Data: base64,
-            folderId: import.meta.env.VITE_DRIVE_FOLDER_ID || '1weyZHMfsjjd01BK10sieZ11cpYXeDOsH'
+            folderId: import.meta.env.VITE_DRIVE_FOLDER_ID || '1ecYUHZVeNt57iDxF6_F0mdJzk8YGna0Q'
           })
         });
         return await response.json();
