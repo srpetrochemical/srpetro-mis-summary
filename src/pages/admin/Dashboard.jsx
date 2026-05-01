@@ -864,7 +864,7 @@ const AdminDashboard = () => {
     setWhatsappSubmitting(true);
     try {
       const scriptUrl = import.meta.env.VITE_APPS_SCRIPT_URL;
-      const targetSpreadsheetId = "1qlSZ41zJ2vh_7o8LxQJgoWx7c2pEOnf41wmiuL1iup4";
+      const targetSpreadsheetId = "1_7I7ZEKeC7vxkuBi8whxQ0OTnA_0C7fagLjDGHLH-Cg";
       const whatsappLinks = [];
 
       for (const id of selectedEmployees) {
