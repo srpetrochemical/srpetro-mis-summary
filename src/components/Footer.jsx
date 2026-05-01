@@ -13,7 +13,7 @@ const Footer = () => {
               rel="noopener noreferrer"
               className="text-blue-600 hover:text-blue-800 font-medium transition-all duration-200 hover:underline focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-1 rounded"
             >
-              Mbjare
+              Mbjare InfoTech
             </a>
           </p>
         </div>
